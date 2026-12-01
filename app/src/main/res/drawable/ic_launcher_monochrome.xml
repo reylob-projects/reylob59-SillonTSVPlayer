@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist S monogram silhouette inside 66dp adaptive safe zone -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M43,32 H69 V41 H43 C40.5,41 39,42.5 39,45 C39,47.5 40.5,49 43,49 H47 V58 H43 C35.5,58 30,52.5 30,45 C30,37.5 35.5,32 43,32 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M65,50 H61 V59 H65 C67.5,59 69,60.5 69,63 C69,65.5 67.5,67 65,67 H39 V76 H65 C72.5,76 78,70.5 78,63 C78,55.5 72.5,50 65,50 Z" />
+    <!-- Forward play triangle inside the S monogram -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M49,44 L66,54 L49,64 Z" />
+</vector>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self' https://appassets.androidplatform.net blob: data:;
+                 script-src 'self' https://appassets.androidplatform.net;
+                 style-src 'self' 'unsafe-inline' https://appassets.androidplatform.net;
+                 img-src 'self' https://appassets.androidplatform.net blob: data:;
+                 font-src 'self' https://appassets.androidplatform.net blob: data:;
+                 connect-src 'self' https://appassets.androidplatform.net blob: data:;
+                 object-src 'none';
+                 frame-src 'none';" />
+  <title>SillonTSV Offline Slide Renderer</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #000000;
+      -webkit-font-smoothing: antialiased;
+    }
+    #stage-host {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: #000000;
+    }
+  </style>
+</head>
+<body>
+  <div id="stage-host"></div>
+  <script type="module" src="https://appassets.androidplatform.net/assets/pptx_renderer/renderer-bridge.js"></script>
+</body>
+</html>

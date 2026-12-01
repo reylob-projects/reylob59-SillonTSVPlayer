@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">SillonTSVPlayer</string>
+    <string name="cast_receiver_app_id" translatable="false"></string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_play_pause">Play or pause</string>
+    <string name="cd_previous_video">Previous video</string>
+    <string name="cd_next_video">Next video</string>
+    <string name="cd_previous_chapter">Previous chapter</string>
+    <string name="cd_next_chapter">Next chapter</string>
+    <string name="cd_fullscreen">Toggle fullscreen</string>
+    <string name="cd_rotate_screen">Rotate screen orientation</string>
+    <string name="cd_aspect_ratio">Cycle aspect ratio</string>
+    <string name="cd_pip">Enter picture in picture</string>
+    <string name="cd_lock_controls">Lock playback controls</string>
+    <string name="cd_unlock_controls">Unlock playback controls</string>
+    <string name="cd_subtitles">Select subtitles</string>
+    <string name="cd_audio_tracks">Select audio track</string>
+    <string name="cd_playback_speed">Playback speed</string>
+    <string name="cd_video_info">Video information</string>
+    <string name="cd_more_options">More player options</string>
+    <string name="cd_toggle_sidebar">Toggle chapter sidebar</string>
+    <string name="cd_add_chapter">Add manual chapter</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_open_file">Open video file</string>
+    <string name="cd_add_folder">Add video folder</string>
+    <string name="no_embedded_chapters">No embedded chapters found.</string>
+</resources>

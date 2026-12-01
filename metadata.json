@@ -1,0 +1,8 @@
+{
+  "name": "Remix SillonTSVPlayer",
+  "description": "Native Android video player with embedded MP4/MKV chapter extraction, permanent chapter sidebar, Google Cast, and external display support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

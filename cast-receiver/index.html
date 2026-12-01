@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SillonTSVPlayer — Cast Receiver</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="//www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
+</head>
+<body>
+  <!-- TV Receiver renders ONLY fullscreen video (with subtitles) OR fullscreen presentation slide.
+       All sidebars, thumbnails, speaker notes, and navigation controls stay exclusively on the phone. -->
+  <cast-media-player id="player"></cast-media-player>
+  <div id="slide-stage" class="hidden" aria-hidden="true">
+    <img id="slide-image" alt="Active Presentation Slide" />
+  </div>
+  <script src="receiver.js"></script>
+</body>
+</html>
